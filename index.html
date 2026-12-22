@@ -112,6 +112,8 @@ section{padding:88px 0}
 .face span{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);background:#fff;border-radius:99px;padding:10px 17px;font:700 14px/1 Figtree,sans-serif;color:var(--slate);white-space:nowrap}
 .iib{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;margin-top:56px;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
 .iib img{height:100%;object-fit:cover;display:block}.iib .t{padding:34px 36px 34px 0}.iib ul{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:18px 24px}.iib li b{display:block;font-size:31px;line-height:1.15}.iib li{font-size:15px;font-weight:500;line-height:1.35}
+.ph3{font-size:27px;margin:64px 0 20px}.yt{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:36px;align-items:center}.ys{list-style:none;margin:0;padding:0}.ys li{padding:14px 0;border-top:1px solid var(--line);font-size:15.5px;font-weight:500;line-height:1.35}.ys li:first-child{border:0}.ys b{display:block;font-size:27px;line-height:1.2}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:44px;align-items:stretch}.two h3{font-size:21px;margin-bottom:4px}.two .cap{padding:20px 24px 24px}.go{display:inline-block;margin-top:10px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .map{width:100%;border-collapse:collapse;margin-top:56px}.map th,.map td{text-align:left;padding:18px 24px 18px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:17px}.map tbody th{width:34%;font-weight:700}.map thead th{font-size:15px;color:var(--muted);font-weight:600}
 .pods{display:grid;grid-template-columns:1.41fr 1fr;gap:26px;margin-top:52px;align-items:start}
 .shot{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff;display:block}.shot img{width:100%;display:block}.cap{padding:15px 20px;font-weight:500}
@@ -127,7 +129,7 @@ dialog{border:0;padding:0;border-radius:14px;width:min(960px,94vw);background:#1
  section{padding:60px 0}.hero{padding:30px 0 44px}.nav{gap:10px;height:62px}.brand{font-size:15px;gap:9px;min-width:0}.nav .btn{padding:0 14px;white-space:nowrap}
  .hero .sub{font-size:18px;margin:16px 0 22px}.hero .btn{flex:1 1 auto;padding:0 16px}.intro{margin-bottom:44px}
  .cl .st{font-size:11.5px}.cl .st b{font-size:20px}
- .step3,.days,.pods{grid-template-columns:1fr}.card,.card:nth-child(n){padding:24px 22px;min-height:0}.money{padding:28px 24px}
+ .step3,.days,.pods,.two{grid-template-columns:1fr}.yt{grid-template-columns:1fr;gap:18px}.ys{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px}.ys li:nth-child(2){border:0}.ys b{font-size:22px}.ph3{margin-top:48px;font-size:23px}.card,.card:nth-child(n){padding:24px 22px;min-height:0}.money{padding:28px 24px}
  .pb{grid-template-columns:118px 1fr 54px;gap:10px;font-size:14.5px}.dots{gap:4px}.bars{gap:12px}.bars .b{height:180px}.bars .b b{font-size:17px}.bars span{font-size:13.5px}
  .cmp th,.cmp td{padding:12px 10px;font-size:14.5px}.yr div{padding:18px}.yr b{font-size:24px}
  .map,.map tbody,.map tr,.map th,.map td{display:block;width:100%!important}.map thead{display:none}.map tr{border-bottom:1px solid var(--line);padding:14px 0}.map th,.map td{border:0;padding:2px 0}
@@ -212,12 +214,17 @@ dialog{border:0;padding:0;border-radius:14px;width:min(960px,94vw);background:#1
 <section class="white" id="me"><div class="wrap">
   <div class="meet"><button class="face" id="play" aria-label="Play Masoom's video"><img src="assets/video-poster.jpg" alt="Masoom Agarwal speaking to camera"><span>▶&nbsp; Watch my video</span></button>
     <div><h2>Why me: I'm already doing this job, on a smaller scale</h2><p class="lead">I'm Masoom. I left Deloitte and started India Invest Better to teach people how to invest. I want to build in education for the long run.</p></div></div>
-  <div class="iib"><img src="assets/cta-clean.jpg" alt="Masoom at the end of a video: Want to learn it properly? Link in the description, then fill the form" width="1335" height="732"><div class="t">
-    <h3 style="font-size:27px">India Invest Better so far</h3><p style="margin-top:6px">Running since July 2025.</p>
-    <ul><li><b>1.6 lakh</b>YouTube views in 90 days, no ad spend</li><li><b>9.1K</b>watch hours in the same 90 days</li><li><b>500+</b>students taught in live sessions</li><li><b>40+</b>learners mentored</li></ul></div></div>
+  <h3 class="ph3">My YouTube channel is proof it's working</h3>
+  <div class="yt"><a class="shot" href="assets/youtube-proof.png" target="_blank"><img src="assets/youtube-proof.png" width="1916" height="867" alt="YouTube Studio for India Invest Better, 7 September to 5 December 2026: 1.6 lakh views, 9.1K watch hours, 594 new subscribers"></a>
+    <ul class="ys"><li><b>Under 2 months</b>to get the channel monetised</li><li><b>1.6 lakh</b>views in 90 days</li><li><b>9.1K</b>hours watched</li><li><b>+594</b>subscribers, no ad spend</li></ul></div>
+  <p class="small" style="margin-top:12px">My YouTube Studio on 5 December 2026. No earnings had come in by then. Tap the picture to enlarge it.</p>
+  <div class="two">
+    <a class="shot" href="https://www.udemy.com/course/stock-market-for-beginners-to-pro-complete-investing-course/" target="_blank" rel="noopener"><img src="assets/udemy-course.jpg" width="750" height="422" alt="Cover of Masoom's Udemy course, Stock Market for Beginners to Pro"><div class="cap"><h3>I'm an instructor on Udemy</h3><p>Stock Market for Beginners to Pro. 11 lectures, 6 hours, live since October 2026. It gives your free basics course a head start.</p><span class="go">See the course</span></div></a>
+    <div class="shot"><img src="assets/cta-clean.jpg" width="1335" height="732" alt="Masoom at the end of a video: Want to learn it properly? Link in the description, then fill the form"><div class="cap"><h3>My videos lead viewers to sign up</h3><p>They point viewers to a sign-up form. I've also mentored 40+ learners and taught 500+ students in live sessions.</p></div></div>
+  </div>
   <table class="map"><thead><tr><th>What this vertical needs</th><th>What I bring</th></tr></thead><tbody>
     <tr><th scope="row">Someone who knows the subject</th><td>CFA Level I, first attempt. Equity research intern who wrote 10+ stock studies. Core member of the Masters' Union Investment Fund.</td></tr>
-    <tr><th scope="row">Someone who can teach it</th><td>Guest lectures across Delhi University colleges, and a 10+ video investing course on YouTube.</td></tr>
+    <tr><th scope="row">Someone who can teach it</th><td>A Udemy course, a 10+ video investing course on YouTube, and guest lectures across Delhi University colleges.</td></tr>
     <tr><th scope="row">Learners without a big ad budget</th><td>Built the path from video to form to lead for India Invest Better, with no ad spend.</td></tr>
     <tr><th scope="row">Experts who say yes</th><td>Brought Prof. Arun Kumar and Nitin Mangal onto a brand-new channel.</td></tr>
     <tr><th scope="row">Care with numbers and rules</th><td>Nearly two years in audit at Deloitte. Found a $1M misstatement and cut audit deviations 90% across a $150M portfolio.</td></tr>
@@ -244,7 +251,8 @@ dialog{border:0;padding:0;border-radius:14px;width:min(960px,94vw);background:#1
     <li>PhysicsWallah course: <a href="https://www.pw.live/finance-courses/batches/stock-market-for-beginners-224282" rel="noopener">pw.live</a>. Unacademy category: <a href="https://unacademy.com/goal/stock-market-and-investment/JHAVR/browse" rel="noopener">unacademy.com</a>. Both seen logged out on 22 December 2026.</li>
     <li>Unacademy Plus plan starting prices: <a href="https://unacademy.com/goal/ca-foundation/BBKWG/subscribe" rel="noopener">CA Foundation</a>, <a href="https://unacademy.com/goal/-/TEWDQ/subscribe" rel="noopener">UGC NET</a>, <a href="https://unacademy.com/goal/cat-other-mba-entrance-tests/XNDUS/subscribe" rel="noopener">CAT</a>. Seen logged out on 22 December 2026.</li>
     <li>NISM certificates: <a href="https://www.nism.ac.in/certifications" rel="noopener">NISM</a>. SEBI's 30-day rule: <a href="https://www.corplawupdates.in/updates/sebi-30-day-lag-educational-price-data-norms-2026" rel="noopener">CorpLawUpdates</a>.</li>
-    <li>YouTube figures: YouTube Studio for India Invest Better, 7 September to 5 December 2026.</li></ul></details>
+    <li>YouTube figures: YouTube Studio for India Invest Better, 7 September to 5 December 2026. Monetisation date: from me.</li>
+    <li>Udemy course details: <a href="https://www.udemy.com/course/stock-market-for-beginners-to-pro-complete-investing-course/" rel="noopener">udemy.com</a>, seen on 23 December 2026.</li></ul></details>
 </div></div>
 
 <dialog id="dlg" aria-label="Founder video"><button class="btn" id="cls">Close</button><video id="vid" controls playsinline preload="none" poster="assets/video-poster.jpg" src="assets/founder-video.mp4"></video></dialog>
